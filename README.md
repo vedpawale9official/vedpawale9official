@@ -1,21 +1,144 @@
-# 💫 About Me:
-I am a Computer Science diploma student/passout (2026 batch) from Pune, Maharashtra, India.<br><br>🎓 I am a fresher looking for opportunities in the IT and technical field.<br><br>💻 I have knowledge of programming, basic software development, and technical problem solving.<br><br>📜 I hold an AutoCAD 2D course certificate and a 10th technical subject certificate.<br><br>🚀 I am interested in coding, technology, software development, and learning new tools.<br><br>📈 I am motivated to build my career, improve my skills, and grow in a professional environment.
+# Hi, I'm Vedant Pawale 👋
 
+### Junior AI Artist | Generative AI Developer | Python Developer
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/vedpawale9official) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/vedpawale9official) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/vedpawale9official) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/vedpawale9official) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/vedpawale9official) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/vedpawale9official) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vedpawale9official@gmail.com) 
+**Building at the intersection of Artificial Intelligence, Software Development, and Cinematic Visual Storytelling.**
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=amazon-aws&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=plastic&logo=bootstrap&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=plastic&logo=flask&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=plastic&logo=Arduino&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=plastic&logo=Raspberry-Pi) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=plastic&logo=githubactions&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=plastic&logo=apache&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=vedpawale9official&theme=github_dark&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=vedpawale9official&theme=github_dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=vedpawale9official&theme=github_dark&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
+I'm a Computer Science graduate (2026) from Pune, Maharashtra, India, passionate about generative AI, cinematic filmmaking, prompt engineering, and building intelligent software solutions.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=vedpawale9official&theme=github_dark&no-frame=false&no-bg=true&margin-w=4)
+I enjoy experimenting with modern AI technologies, developing creative workflows, automating tasks, and turning ideas into practical projects.
 
 ---
-[![](https://komarev.com/ghpvc/?username=vedpawale9official&icon=0&color=1)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## About Me
+
+- 🎓 Diploma in Computer Science — 2026 Graduate.
+- 🎬 Interested in Generative AI Filmmaking and Cinematic Visual Production.
+- 🤖 Working with AI image and video generation workflows.
+- 🧠 Interested in Prompt Engineering, AI Automation, and Computer Vision.
+- 🐍 Developing with Python, APIs, and software development tools.
+- ☁️ Exploring Cloud Computing and Decentralized GPU Infrastructure.
+- 🎨 Interested in visual storytelling, composition, lighting, and cinematic motion.
+- 📍 Pune, Maharashtra, India.
+
+---
+
+## AI & Creative Technologies
+
+**AI Image Generation**
+
+![Nano Banana](https://img.shields.io/badge/Nano_Banana-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Midjourney](https://img.shields.io/badge/Midjourney-000000?style=for-the-badge)
+![Leonardo AI](https://img.shields.io/badge/Leonardo_AI-6C5CE7?style=for-the-badge)
+
+**AI Video & Motion Generation**
+
+![Kling AI](https://img.shields.io/badge/Kling_AI-111111?style=for-the-badge)
+![Seedance](https://img.shields.io/badge/Seedance-5B4BDB?style=for-the-badge)
+![Runway](https://img.shields.io/badge/Runway-000000?style=for-the-badge)
+
+**AI & Prompt Engineering**
+
+![Gemini](https://img.shields.io/badge/Google_Gemini-8E75FF?style=for-the-badge&logo=googlegemini&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-FF6F61?style=for-the-badge)
+
+---
+
+## Technical Skills
+
+**Programming & Development**
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Creative & Visual Tools**
+
+![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+![Photopea](https://img.shields.io/badge/Photopea-18A497?style=for-the-badge)
+
+**Development & Infrastructure**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+---
+
+## Featured Projects
+
+### 🎬 Cinematic AI Concept Reel & Decentralized Cloud Video Pipeline
+
+**Technologies:** Nano Banana Pro/2, Kling 3.0, Seedance 2.0, Decentralized GPU Cloud
+
+- Translated visual concepts and bilingual scripts into consistent AI-generated characters, environments, costumes, and keyframes.
+- Converted static images into cinematic motion sequences using AI video generation tools.
+- Experimented with decentralized GPU infrastructure for cost-efficient video rendering.
+- Performed visual quality control and prompt refinement to reduce morphing and visual artifacts.
+
+### 🤖 AI Prompt Engineering & Visual Storyboard Assistant
+
+**Technologies:** Python, Gemini API, OpenAI API
+
+- Developed a prompt-structuring workflow that converts scene descriptions into detailed cinematic prompts.
+- Incorporated camera angles, lighting, color palettes, and visual moods into structured prompts.
+- Automated keyframe organization using production folder structures and naming conventions.
+
+### 👁️ Intelligent Visual Frame Analysis & Monitoring System
+
+**Technologies:** Python, OpenCV, Flask
+
+- Developed a real-time camera feed analysis pipeline.
+- Implemented human detection and motion tracking.
+- Automated keyframe snapshot extraction.
+- Created a visual review dashboard for inspecting captured frames and managing media logs.
+
+---
+
+## Professional Experience
+
+**Generative AI & Prompt Workflow Intern | 2025–2026**
+
+- Worked with Gemini API, OpenAI API, and generative AI visual synthesis tools.
+- Optimized creative production workflows, achieving approximately 60% faster production turnaround.
+- Used cloud and decentralized GPU networks to reduce rendering and compute costs by approximately 30%.
+- Refined image-generation prompts and resolved visual consistency issues.
+- Conducted Level-1 quality control for generated visual assets.
+
+---
+
+## GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=vedpawale9official&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedpawale9official&layout=compact&theme=github_dark&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=vedpawale9official&theme=github-dark-blue&hide_border=true" />
+</p>
+
+---
+
+## Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-vedpawale9official-181717?style=for-the-badge&logo=github)](https://github.com/vedpawale9official)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/vedpawale9official)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vedpawale9official@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/vedpawale9official)
+[![Discord](https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/vedpawale9official)
+
+---
+
+<p align="center">
+  <i>"Combining creativity, code, and artificial intelligence to build what's next."</i>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=vedpawale9official&label=Profile%20Views&color=blue&style=flat" alt="Profile Views" />
+</p>
